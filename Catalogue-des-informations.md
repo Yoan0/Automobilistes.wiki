@@ -16,7 +16,7 @@ Cette page contiens les classes d'information dans laquelle sera divisé ma popu
 
 -salaire actuel
 
--Automobilistes dans la famille?
+-Famille dans le sport
 
 -Année de naissance - /déces
 

@@ -14,8 +14,6 @@ Cette page contiens les classes d'information dans laquelle sera divisé ma popu
 
 -Années actif (début - fin)
 
--Statut économique (à la naissance)
-
 -salaire actuel
 
 -Automobilistes dans la famille?

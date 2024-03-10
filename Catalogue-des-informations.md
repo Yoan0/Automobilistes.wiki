@@ -20,7 +20,7 @@ Cette page contiens les classes d'information dans laquelle sera divisé ma popu
 
 -Année de naissance - /déces
 
-# écuries
+# Ecuries
 
 -Années dans le sport
 

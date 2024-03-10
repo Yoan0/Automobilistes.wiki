@@ -30,7 +30,7 @@ Cette page contiens les classes d'information dans laquelle sera divisé ma popu
 
 -Victoires
 
-# # Saisons de f1
+# Saisons de f1
 
 -Durée de la saison
 

@@ -1,6 +1,7 @@
 ### transcription du modèle conceptuel sous forme relationnelle
 
-
+/
+/
 
 
 Conducteur(pk_Conducteur, fk_Nom_complet, Nationalité/es, fk_Ecuries(équipe), fK_Championnats_remportées, Victoires, Années_actif, salaire_actuel, Famille_dans_le_sport, Années_de_vie)

@@ -1,15 +1,40 @@
-Cette page contiens les classes d'information dans le quelle sera divisé ma population de pilotes de Formule 1 (liste:https://en.wikipedia.org/wiki/List_of_Formula_One_drivers)
+Cette page contiens les classes d'information dans laquelle sera divisé ma population de pilotes de Formule 1
+
+# Conducteurs
 
 -Nom complet
 
--Nationalité
+-Nationalité/es
+
+-Ecuries (équipe)
 
 -Championnats remportées
 
 -Victoires
 
--Années actif
+-Années actif (début - fin)
 
--Classe sociale (à la naissance)
+-Statut économique (à la naissance)
+
+-salaire actuel
 
 -Automobilistes dans la famille?
+
+-Année de naissance - /déces
+
+# écuries
+
+-Années dans le sport
+
+-Championnats
+
+-Victoires
+
+#Saisons de f1
+
+-Durée de la saison
+
+-Quantité de courses
+
+
+

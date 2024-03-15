@@ -1,15 +1,15 @@
-### transcription du modèle conceptuel sous forme relationnelle
+### Transcription du modèle conceptuel sous forme relationnelle
 
 
 
 
-Conducteur(pk_Conducteur, fk_Nom_complet, Nationalité/es, fk_Ecuries(équipe), fK_Championnats_remportées, Victoires, Années_actif, salaire_actuel, Famille_dans_le_sport, Age)
+Conducteur(pk_conducteur, fk_complete_name, nationalite, fk_ecuries, fK_championships, victoires, active_years, salaire_actuel, famille_dans_le_sport, Age)
 
 
-Ecuries(pk_ecurie, année_active, Championnats_e, Victoires_e)
+ecuries(pk_ecurie, active_years_e, championships_e, victoires_e)
 
 
-Saisons de f1(pk_Saison, Durée_saison, courses_n0 , Vainceur)
+Saisons de f1(pk_saison, season_lenght, courses_n0 , winner)
 
 
 Pursuit(fk_conducteur, fk_ecurie)

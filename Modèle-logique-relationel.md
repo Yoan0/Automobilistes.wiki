@@ -14,7 +14,7 @@ pk_Team, Name, Age, fk_Championships, fk_Wins, fk_Drivers_pursuit, fk_Nationalit
 
 
 Season: (
-pk_Season, fk_Season_Debut, fk_Season_Finale, World_Champion, Constructor_Champion
+pk_Season, year, World_Champion, Constructor_Champion
 )
 
 Race: (

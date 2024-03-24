@@ -2,7 +2,9 @@ Cette page contiens les classes d'information dans laquelle sera divisé ma popu
 
 # Conducteurs
 
--Nom complet
+* Name
+* Birthplace
+
 
 -Nationalité/es
 

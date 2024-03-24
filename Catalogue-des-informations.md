@@ -4,37 +4,51 @@ Cette page contiens les classes d'information dans laquelle sera divisé ma popu
 
 * Name
 * Birthplace
+* Age
+* N° World Championships
+* Wins
+* Active Years
+* Salary (highest)
+* Familiy in the sport
+* Team
 
+# Teams
 
--Nationalité/es
+* Name
+* Age
+* Championships
+* Wins
+* Drivers
+* Nationality
 
--Ecuries (équipe)
+# Season
 
--Championnats remportées
+* Season Debut
+* Season Finale
+* World Champion
+* Constructor Champion
 
--Victoires
+# Race
 
--Années actif (début - fin)
+* Winner
+* Crashes
+* Engine Failures
+* Location
+* Date
 
--salaire actuel
+# Geographical Place
 
--Famille dans le sport
+* Country
+* Continent
+* City
 
--Année de naissance - /déces
+# Appelation
 
-# Ecuries
+* Name
+* Nickname
+* Language
 
--Années dans le sport
+# Pursuit
 
--Championnats
-
--Victoires
-
-# Saisons de f1
-
--Durée de la saison
-
--Quantité de courses
-
--Vainceur
-
+* Date Beginning
+* Date End

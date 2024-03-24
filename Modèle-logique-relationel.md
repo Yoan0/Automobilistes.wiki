@@ -18,7 +18,7 @@ pk_Season, fk_Season_Debut, fk_Season_Finale, World_Champion, Constructor_Champi
 )
 
 Race: (
-pk_Race, Winner, Crashes, Engine_Failures, fk_Location, Date
+pk_Race, Winner, DNF, fk_Location, Date
 )
 
 

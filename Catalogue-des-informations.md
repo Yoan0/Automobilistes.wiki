@@ -3,12 +3,12 @@ Cette page contiens les classes d'information dans laquelle sera divisé ma popu
 # Person
 
 * Name
+* Surname(?
 * Birthplace
 * Age
 * N° World Championships
 * Wins
 * Active Years
-* Salary (highest)
 * Familiy in the sport
 * Team
 
@@ -25,14 +25,14 @@ Cette page contiens les classes d'information dans laquelle sera divisé ma popu
 
 * Season Debut
 * Season Finale
+* Ammount of races
 * World Champion
 * Constructor Champion
+* Year
 
 # Race
 
 * Winner
-* Crashes
-* Engine Failures
 * Location
 * Date
 

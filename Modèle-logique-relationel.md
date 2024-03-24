@@ -35,3 +35,8 @@ pk_appelation, fk_Name, Nickname, Language
 Pursuit: (
 pk_Pursuit, Date_Beginning, Date End, ??????
 )
+
+
+
+cambie en season, year y saque debut y finale,
+y creo que ta

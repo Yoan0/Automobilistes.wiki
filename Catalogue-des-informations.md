@@ -1,6 +1,6 @@
 Cette page contiens les classes d'information dans laquelle sera divisé ma population de pilotes de Formule 1
 
-# Conducteurs
+# Person
 
 * Name
 * Birthplace

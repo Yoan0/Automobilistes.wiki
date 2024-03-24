@@ -1,15 +1,37 @@
 ### Transcription du modèle conceptuel sous forme relationnelle
 
+--------------
+
+Person: (
+pk_Driver, fk_Name, fk_Birthplace, pk_Age, fk_Num_World_Championships, fk_Wins, pk_Active_Years, pk_Salary, pk_Familiy_in_sport, fk_Team
+)
+
+
+Teams: (
+pk_Team, pk_Name, pk_Age, fk_Championships, fk_Wins, fk_Drivers, fk_Nationality
+)
 
 
 
-Conducteur(pk_conducteur, fk_complete_name, nationalite, fk_ecuries, fK_championships, victoires, active_years, salaire_actuel, famille_dans_le_sport, Age)
+Season: (
+pk_Season, fk_Season_Debut, fk_Season_Finale, pk_World_Champion, pk_Constructor_Champion
+)
+
+Race: (
+pk_Race, pk_Winner, pk_Crashes, pk_Engine_Failures, fk_Location, pk_Date
+)
 
 
-ecuries(pk_ecurie, active_years_e, championships_e, victoires_e)
+Geographical Place: (
+pk_Place, pk_Country, pk_Continent, pk_City
+)
 
 
-Saisons de f1(pk_saison, season_lenght, courses_n0 , winner)
+Appelation : (
+pk_appelation, fk_Name, pk_Nickname, pk_Language
+)
 
 
-Pursuit(fk_conducteur, fk_ecurie)
+Pursuit: (
+pk_Pursuit, pk_Date Beginning, pk_Date End, ??????
+)

@@ -1,12 +1,15 @@
 Conducteurs de f1:
 
- SELECT DISTINCT ?f1_Driver ?driverLabel ?race_starts WHERE {
-  ?f1_Driver wdt:P106 wd:Q10841764 .
-  ?f1_Driver wdt:P1350 ?race_starts .
-  ?f1_Driver wdt:P54 ?sports_team .
-  SERVICE wikibase:label { 
-    bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en" .
-    ?f1_Driver rdfs:label ?driverLabel .
+ SELECT DISTINCT ?item ?itemLabel WHERE {
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]". }
+  {
+    SELECT DISTINCT ?item WHERE {
+      ?item p:P106 ?statement0.
+      ?statement0 (ps:P106/(wdt:P279*)) wd:Q10841764.
+      ?item p:P1350 ?statement1.
+      ?statement1 (psv:P1350/wikibase:quantityAmount) ?numericQuantity.
+      FILTER(?numericQuantity > "1"^^xsd:decimal)
+    }
   }
  }
 

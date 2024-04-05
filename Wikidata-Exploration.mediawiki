@@ -13,4 +13,16 @@ Conducteurs de f1:
   }
  }
 
+
+
+ SELECT DISTINCT ?f1_Driver ?driverLabel ?race_starts WHERE {
+  ?f1_Driver wdt:P106 wd:Q10841764 .
+  ?f1_Driver wdt:P1350 ?race_starts .
+  ?f1_Driver wdt:P54 ?sports_team .
+  SERVICE wikibase:label { 
+    bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en" .
+    ?f1_Driver rdfs:label ?driverLabel .
+  }
+ }
+
 Voici le code SPARQL pour avoir la liste des pilotes de Formule 1 dans la base de données.

@@ -20,7 +20,7 @@ j'ai ensuite fait une première requete pour filtrer les conducteurs de f1, avec
 J'ai ensuite ajouté les autres colonnes nécessaires pour completer la base de données:
 Requete SPARQL: https://w.wiki/9kmN
 
-SELECT DISTINCT ?item ?itemLabel ?winCount ?dateOfBirth ?placeOfBirthLabel WHERE {
+```SELECT DISTINCT ?item ?itemLabel ?winCount ?dateOfBirth ?placeOfBirthLabel WHERE {
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]". }
   {
     SELECT DISTINCT ?item WHERE {
@@ -44,4 +44,4 @@ SELECT DISTINCT ?item ?itemLabel ?winCount ?dateOfBirth ?placeOfBirthLabel WHERE
     FILTER(LANG(?placeOfBirthLabel) = "[AUTO_LANGUAGE]")
   }
 }
-
+```

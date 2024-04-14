@@ -18,6 +18,11 @@ j'ai ensuite fait une première requete pour filtrer les conducteurs de f1, avec
 ```
 
 J'ai ensuite ajouté les autres colonnes nécessaires pour completer la base de données:
+
+
+(lieux de naissance, année de naissance, victoires,.)
+
+
 Requete SPARQL: https://w.wiki/9kmN
 
 ```SELECT DISTINCT ?item ?itemLabel ?winCount ?dateOfBirth ?placeOfBirthLabel WHERE {

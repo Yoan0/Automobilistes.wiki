@@ -1,0 +1,47 @@
+### Première inspection
+Je suis rentré dans le site wikidata [d'un automobiliste au hasard ](https://www.wikidata.org/wiki/Q2239218) pour trouver les n° de proprietés dont j'avais besoin (nombre de victoires, lieux de naissance, ocupation, etc) ainsi que pour trouver le code wikidata des pilotes (wd:Q10841764)
+
+### Requettes
+j'ai ensuite fait une première requete pour filtrer les conducteurs de f1, avec un filtre qui netoye les données (il inclus que les conducteurs avec plus d'une course de f1 dans leurs carrières):
+```SELECT DISTINCT ?item ?itemLabel WHERE {
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]". }
+  {
+    SELECT DISTINCT ?item WHERE {
+      ?item p:P106 ?statement0.
+      ?statement0 (ps:P106/(wdt:P279*)) wd:Q10841764.
+      ?item p:P1350 ?statement1.
+      ?statement1 (psv:P1350/wikibase:quantityAmount) ?numericQuantity.
+      FILTER(?numericQuantity > "1"^^xsd:decimal)
+    }
+  }
+ }
+```
+
+J'ai ensuite ajouté les autres colonnes nécessaires pour completer la base de données:
+Requete SPARQL: https://w.wiki/9kmN
+
+SELECT DISTINCT ?item ?itemLabel ?winCount ?dateOfBirth ?placeOfBirthLabel WHERE {
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]". }
+  {
+    SELECT DISTINCT ?item WHERE {
+      ?item p:P106 ?statement0.
+      ?statement0 (ps:P106/(wdt:P279*)) wd:Q10841764.
+      ?item p:P1350 ?statement1.
+      ?statement1 (psv:P1350/wikibase:quantityAmount) ?numericQuantity.
+      FILTER(?numericQuantity > "1"^^xsd:decimal)
+    }
+  }
+  OPTIONAL {
+    ?item p:P1355 ?winStatement.
+    ?winStatement ps:P1355 ?winCount.
+  }
+  OPTIONAL {
+    ?item wdt:P569 ?dateOfBirth.
+  }
+  OPTIONAL {
+    ?item wdt:P19 ?placeOfBirth.
+    ?placeOfBirth rdfs:label ?placeOfBirthLabel.
+    FILTER(LANG(?placeOfBirthLabel) = "[AUTO_LANGUAGE]")
+  }
+}
+

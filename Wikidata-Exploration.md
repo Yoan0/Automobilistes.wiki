@@ -19,6 +19,44 @@ j'ai ensuite fait une première requete pour filtrer les conducteurs de f1, avec
 
 J'ai ensuite ajouté les autres colonnes nécessaires pour completer la base de données:
 
+Victoires:
+```
+SELECT DISTINCT ?item ?itemLabel ?wins WHERE {
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]". }
+  {
+    SELECT DISTINCT ?item WHERE {
+      ?item p:P106 ?statement0.
+      ?statement0 (ps:P106/(wdt:P279*)) wd:Q10841764.
+      ?item p:P1350 ?statement1.
+      ?statement1 (psv:P1350/wikibase:quantityAmount) ?numericQuantity.
+      FILTER(?numericQuantity > "1"^^xsd:decimal)
+    }
+  }
+  OPTIONAL {
+    ?item p:P1355 ?winStatement.
+    ?winStatement ps:P1355 ?wins.
+   }
+}
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 (lieux de naissance, année de naissance, victoires,.)
 

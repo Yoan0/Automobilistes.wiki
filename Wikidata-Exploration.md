@@ -40,22 +40,26 @@ SELECT DISTINCT ?item ?itemLabel ?wins WHERE {
 ```
 
 Datte de naissance:
+Pour celle ci, j'ai du faire une première demande appelée "dateOfBirth" qui extrait la datte complète de chaque pilote, en suite, dans la ligne SELECT, j'ai ajouté un filtre: "(SUBSTR(STR(?dateOfBirth), 1, 4)" ou "STR..." transforme le format de la datte extraite en STRING, et "SUBSTR... 1,4" soustrait les dattes pour garder les 4 premiers caractères, donc l'année de naissance.  
+
 ```
-SELECT DISTINCT ?item ?itemLabel ?dateOfBirth WHERE {
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]". }
+SELECT DISTINCT ?item ?itemLabel (SUBSTR(STR(?dateOfBirth), 1, 4) AS ?birthYear) WHERE {
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]", "en". }
   {
     SELECT DISTINCT ?item WHERE {
       ?item p:P106 ?statement0.
-      ?statement0 (ps:P106/(wdt:P279*)) wd:Q10841764.
+      ?statement0 (ps:P106/(wdt:P279*)) wd:Q10841764.  # Assuming Q10841764 corresponds to Formula 1 drivers
       ?item p:P1350 ?statement1.
       ?statement1 (psv:P1350/wikibase:quantityAmount) ?numericQuantity.
       FILTER(?numericQuantity > "1"^^xsd:decimal)
     }
   }
-  OPTIONAL {
+ 
+ OPTIONAL {
     ?item wdt:P569 ?dateOfBirth.
    }
 }
+
 
 ```
 
@@ -80,13 +84,13 @@ SELECT DISTINCT ?item ?itemLabel ?dateOfBirth WHERE {
 
 
 Requete SPARQL: https://w.wiki/9kmN
-
-```SELECT DISTINCT ?item ?itemLabel ?winCount ?dateOfBirth ?placeOfBirthLabel WHERE {
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]". }
+```
+SELECT DISTINCT ?item ?itemLabel ?wins (SUBSTR(STR(?dateOfBirth), 1, 4) AS ?birthYear) WHERE {
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]", "en". }
   {
     SELECT DISTINCT ?item WHERE {
       ?item p:P106 ?statement0.
-      ?statement0 (ps:P106/(wdt:P279*)) wd:Q10841764.
+      ?statement0 (ps:P106/(wdt:P279*)) wd:Q10841764.  # Assuming Q10841764 corresponds to Formula 1 drivers
       ?item p:P1350 ?statement1.
       ?statement1 (psv:P1350/wikibase:quantityAmount) ?numericQuantity.
       FILTER(?numericQuantity > "1"^^xsd:decimal)
@@ -94,15 +98,10 @@ Requete SPARQL: https://w.wiki/9kmN
   }
   OPTIONAL {
     ?item p:P1355 ?winStatement.
-    ?winStatement ps:P1355 ?winCount.
-  }
-  OPTIONAL {
+    ?winStatement ps:P1355 ?wins.
+   }
+ OPTIONAL {
     ?item wdt:P569 ?dateOfBirth.
-  }
-  OPTIONAL {
-    ?item wdt:P19 ?placeOfBirth.
-    ?placeOfBirth rdfs:label ?placeOfBirthLabel.
-    FILTER(LANG(?placeOfBirthLabel) = "[AUTO_LANGUAGE]")
-  }
+   }
 }
 ```

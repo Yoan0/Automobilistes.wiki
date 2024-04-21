@@ -4,7 +4,7 @@ Je suis rentré dans le site wikidata [d'un automobiliste au hasard ](https://ww
 ## Requettes:
 j'ai ensuite fait une première requete pour filtrer les conducteurs de f1, avec un filtre qui netoye les données (il inclus que les conducteurs avec plus d'une course de f1 dans leurs carrières):
 ```SELECT DISTINCT ?item ?itemLabel WHERE {
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]". }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
   {
     SELECT DISTINCT ?item WHERE {
       ?item p:P106 ?statement0.

@@ -39,7 +39,25 @@ SELECT DISTINCT ?item ?itemLabel ?wins WHERE {
 }
 ```
 
+Datte de naissance:
+```
+SELECT DISTINCT ?item ?itemLabel ?dateOfBirth WHERE {
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]". }
+  {
+    SELECT DISTINCT ?item WHERE {
+      ?item p:P106 ?statement0.
+      ?statement0 (ps:P106/(wdt:P279*)) wd:Q10841764.
+      ?item p:P1350 ?statement1.
+      ?statement1 (psv:P1350/wikibase:quantityAmount) ?numericQuantity.
+      FILTER(?numericQuantity > "1"^^xsd:decimal)
+    }
+  }
+  OPTIONAL {
+    ?item wdt:P569 ?dateOfBirth.
+   }
+}
 
+```
 
 
 

@@ -50,7 +50,7 @@ SELECT DISTINCT ?item ?itemLabel (SUBSTR(STR(?dateOfBirth), 1, 4) AS ?birthYear)
   {
     SELECT DISTINCT ?item WHERE {
       ?item p:P106 ?statement0.
-      ?statement0 (ps:P106/(wdt:P279*)) wd:Q10841764.  # Assuming Q10841764 corresponds to Formula 1 drivers
+      ?statement0 (ps:P106/(wdt:P279*)) wd:Q10841764.
       ?item p:P1350 ?statement1.
       ?statement1 (psv:P1350/wikibase:quantityAmount) ?numericQuantity.
       FILTER(?numericQuantity > "1"^^xsd:decimal)
@@ -92,7 +92,7 @@ SELECT DISTINCT ?item ?itemLabel ?wins (SUBSTR(STR(?dateOfBirth), 1, 4) AS ?birt
   {
     SELECT DISTINCT ?item WHERE {
       ?item p:P106 ?statement0.
-      ?statement0 (ps:P106/(wdt:P279*)) wd:Q10841764.  # Assuming Q10841764 corresponds to Formula 1 drivers
+      ?statement0 (ps:P106/(wdt:P279*)) wd:Q10841764. 
       ?item p:P1350 ?statement1.
       ?statement1 (psv:P1350/wikibase:quantityAmount) ?numericQuantity.
       FILTER(?numericQuantity > "1"^^xsd:decimal)

@@ -33,8 +33,8 @@ SELECT DISTINCT ?item ?itemLabel ?wins WHERE {
     }
   }
   OPTIONAL {
-    ?item p:P1355 ?winStatement.
-    ?winStatement ps:P1355 ?wins.
+    ?item p:P1355 ?winss.
+    ?winss ps:P1355 ?wins.
    }
 }
 ```

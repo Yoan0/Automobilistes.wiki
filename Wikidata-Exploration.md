@@ -42,10 +42,10 @@ SELECT DISTINCT ?item ?itemLabel ?wins WHERE {
 ### Datte de naissance:
 
 
-Pour celle ci, j'ai du faire une première demande appelée "dateOfBirth" qui extrait la datte complète de chaque pilote, en suite, dans la ligne SELECT, j'ai ajouté un filtre: "(SUBSTR(STR(?dateOfBirth), 1, 4)" ou "STR..." transforme le format de la datte extraite en STRING, et "SUBSTR... 1,4" soustrait les dattes pour garder les 4 premiers caractères, donc l'année de naissance.  
+Pour celle ci, j'ai du faire une première demande appelée "Birthdate" qui extrait la datte complète de chaque pilote, en suite, dans la ligne SELECT, j'ai ajouté un filtre: "(SUBSTR(STR(?dateOfBirth), 1, 4)" ou "STR..." transforme le format de la datte extraite en STRING, et "SUBSTR... 1,4" soustrait les dattes pour garder les 4 premiers caractères, donc l'année de naissance.  
 
 ```
-SELECT DISTINCT ?item ?itemLabel (SUBSTR(STR(?dateOfBirth), 1, 4) AS ?birthYear) WHERE {
+SELECT DISTINCT ?item ?itemLabel (SUBSTR(STR(?Birthdate), 1, 4) AS ?birthYear) WHERE {
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]", "en". }
   {
     SELECT DISTINCT ?item WHERE {
@@ -58,10 +58,9 @@ SELECT DISTINCT ?item ?itemLabel (SUBSTR(STR(?dateOfBirth), 1, 4) AS ?birthYear)
   }
  
  OPTIONAL {
-    ?item wdt:P569 ?dateOfBirth.
+    ?item wdt:P569 ?Birthdate.
    }
 }
-
 
 ```
 

@@ -1,7 +1,7 @@
-### Première inspection
+## Première inspection
 Je suis rentré dans le site wikidata [d'un automobiliste au hasard ](https://www.wikidata.org/wiki/Q2239218) pour trouver les n° de proprietés dont j'avais besoin (nombre de victoires, lieux de naissance, ocupation, etc) ainsi que pour trouver le code wikidata des pilotes (wd:Q10841764)
 
-### Requettes
+## Requettes:
 j'ai ensuite fait une première requete pour filtrer les conducteurs de f1, avec un filtre qui netoye les données (il inclus que les conducteurs avec plus d'une course de f1 dans leurs carrières):
 ```SELECT DISTINCT ?item ?itemLabel WHERE {
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]". }

@@ -22,7 +22,7 @@ J'ai ensuite ajouté les autres colonnes nécessaires pour completer la base de 
 ### Victoires:
 ```
 SELECT DISTINCT ?item ?itemLabel ?wins WHERE {
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]". }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
   {
     SELECT DISTINCT ?item WHERE {
       ?item p:P106 ?statement0.

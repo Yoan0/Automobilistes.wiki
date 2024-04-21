@@ -64,6 +64,30 @@ SELECT DISTINCT ?item ?itemLabel (SUBSTR(STR(?Birthdate), 1, 4) AS ?birthYear) W
 
 ```
 
+### Nationalité:
+```
+SELECT ?item ?itemLabel (SAMPLE(?nationalityLabel) AS ?nationality) WHERE {
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]", "en". }
+  {
+    SELECT DISTINCT ?item WHERE {
+      ?item p:P106 ?statement0.
+      ?statement0 (ps:P106/(wdt:P279*)) wd:Q10841764.  # Assuming Q10841764 corresponds to Formula 1 drivers
+      ?item p:P1350 ?statement1.
+      ?statement1 (psv:P1350/wikibase:quantityAmount) ?numericQuantity.
+      FILTER(?numericQuantity > "1"^^xsd:decimal)
+    }
+  }
+  OPTIONAL {
+    ?item wdt:P27 ?nationality.
+    SERVICE wikibase:label {
+      bd:serviceParam wikibase:language "en".
+      ?nationality rdfs:label ?nationalityLabel.
+    }
+  }
+}
+GROUP BY ?item ?itemLabel
+```
+
 
 
 

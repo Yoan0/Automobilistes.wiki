@@ -65,13 +65,14 @@ SELECT DISTINCT ?item ?itemLabel (SUBSTR(STR(?Birthdate), 1, 4) AS ?birthYear) W
 ```
 
 ### Nationalité:
+Pour extraire la nationalité, j'ai crée une clause OPTIONAL, qui prends la propriété P27 de wikidata, je filtre ensuite pour avoir que les résultats en anglais. Pour éviter que les conducteurs qui ont plusieurs nationalités apparaissent deux fois, je regroupe les résultats (GROUP BY..), et dans la ligne SELECT, je prends un sample de ce groupe, donc dans le cas de plusieurs nationalités, le système en prendra une aux hasard
 ```
 SELECT ?item ?itemLabel (SAMPLE(?nationalityLabel) AS ?nationality) WHERE {
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]", "en". }
   {
     SELECT DISTINCT ?item WHERE {
       ?item p:P106 ?statement0.
-      ?statement0 (ps:P106/(wdt:P279*)) wd:Q10841764.  # Assuming Q10841764 corresponds to Formula 1 drivers
+      ?statement0 (ps:P106/(wdt:P279*)) wd:Q10841764.
       ?item p:P1350 ?statement1.
       ?statement1 (psv:P1350/wikibase:quantityAmount) ?numericQuantity.
       FILTER(?numericQuantity > "1"^^xsd:decimal)
@@ -105,7 +106,7 @@ GROUP BY ?item ?itemLabel
 
 
 
-(lieux de naissance, année de naissance, victoires,.)
+
 
 
 Requete SPARQL: https://w.wiki/9kmN

@@ -19,7 +19,7 @@ j'ai ensuite fait une première requete pour filtrer les conducteurs de f1, avec
 
 J'ai ensuite ajouté les autres colonnes nécessaires pour completer la base de données:
 
-###Victoires:
+### Victoires:
 ```
 SELECT DISTINCT ?item ?itemLabel ?wins WHERE {
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]". }
@@ -39,7 +39,7 @@ SELECT DISTINCT ?item ?itemLabel ?wins WHERE {
 }
 ```
 
-###Datte de naissance:
+### Datte de naissance:
 
 
 Pour celle ci, j'ai du faire une première demande appelée "dateOfBirth" qui extrait la datte complète de chaque pilote, en suite, dans la ligne SELECT, j'ai ajouté un filtre: "(SUBSTR(STR(?dateOfBirth), 1, 4)" ou "STR..." transforme le format de la datte extraite en STRING, et "SUBSTR... 1,4" soustrait les dattes pour garder les 4 premiers caractères, donc l'année de naissance.  

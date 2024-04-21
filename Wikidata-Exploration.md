@@ -110,24 +110,38 @@ GROUP BY ?item ?itemLabel
 
 
 Requete SPARQL: https://w.wiki/9kmN
+### Tous ensempble:
 ```
-SELECT DISTINCT ?item ?itemLabel ?wins (SUBSTR(STR(?dateOfBirth), 1, 4) AS ?birthYear) WHERE {
+SELECT DISTINCT ?item ?itemLabel ?wins ?birthYear (SAMPLE(?nationalityLabel) AS ?nationality) WHERE {
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]", "en". }
+
   {
     SELECT DISTINCT ?item WHERE {
       ?item p:P106 ?statement0.
-      ?statement0 (ps:P106/(wdt:P279*)) wd:Q10841764. 
+      ?statement0 (ps:P106/(wdt:P279*)) wd:Q10841764.
       ?item p:P1350 ?statement1.
       ?statement1 (psv:P1350/wikibase:quantityAmount) ?numericQuantity.
       FILTER(?numericQuantity > "1"^^xsd:decimal)
     }
   }
+
   OPTIONAL {
-    ?item p:P1355 ?winStatement.
-    ?winStatement ps:P1355 ?wins.
-   }
- OPTIONAL {
-    ?item wdt:P569 ?dateOfBirth.
-   }
+    ?item p:P1355 ?winss.
+    ?winss ps:P1355 ?wins.
+  }
+  
+  OPTIONAL {
+    ?item wdt:P569 ?Birthdate.
+  }
+  BIND(IF(BOUND(?Birthdate), SUBSTR(STR(?Birthdate), 1, 4), "Unknown") AS ?birthYear)
+
+  OPTIONAL {
+    ?item wdt:P27 ?nationality.
+    SERVICE wikibase:label {
+      bd:serviceParam wikibase:language "en".
+      ?nationality rdfs:label ?nationalityLabel.
+    }
+  }
 }
+GROUP BY ?item ?itemLabel ?wins ?birthYear
 ```

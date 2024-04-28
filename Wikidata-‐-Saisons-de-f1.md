@@ -1,4 +1,4 @@
-L'éxtraction des saisons était la plus simple, du fait que la Formule 1 existe depuis 1950, Il existent seulement 75 saisons (une par année), donc j'ai fàcilement extrait les données dont j'avais besoin d'un seul coup:
+L'éxtraction des saisons était la plus simple, du fait que la Formule 1 existe depuis 1950, Il existent seulement 75 saisons (une par année), donc j'ai fàcilement extrait les données dont j'avais besoin, qui peut etre séparéée en deux parties:
 
 ```
 SELECT 
@@ -8,7 +8,11 @@ WHERE {
           wdt:P393 ?edition;
           wdt:P585 ?date.
 
-  
+```
+
+et: 
+
+```
   OPTIONAL {
     ?season p:P1346 ?championshipStatement.
     ?championshipStatement ps:P1346 ?driver;

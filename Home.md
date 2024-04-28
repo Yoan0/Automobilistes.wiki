@@ -9,8 +9,10 @@ Wiki du Dépôt qui regroupe des informations des automobilistes de la Formule 1
 
 ### Extraction de données
 [Exploration Dbpedia](https://github.com/Yoan0/Automobilistes/wiki/DBpedia-Exploration)
+Exploration Wikidata:
 
-[Exploration Wikidata](https://github.com/Yoan0/Automobilistes/wiki/Wikidata-Exploration)
+[Conducteurs de f1](https://github.com/Yoan0/Automobilistes/wiki/Wikidata-Exploration)
+[Saisons de f1](https://github.com/Yoan0/Automobilistes/wiki/Wikidata-%E2%80%90-Saisons-de-f1)
 
 ### Analyse/questions
 [Questionnement](https://github.com/Yoan0/Automobilistes/wiki/Questionnement)

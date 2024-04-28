@@ -1,5 +1,7 @@
 L'éxtraction des saisons était la plus simple, du fait que la Formule 1 existe depuis 1950, Il existent seulement 75 saisons (une par année), donc j'ai fàcilement extrait les données dont j'avais besoin, qui peut etre séparéée en deux parties:
 
+[Acces à la requette](https://w.wiki/9uZL)
+
 ```
 SELECT 
   ?season ?seasonLabel ?edition ?date ?driverLabel ?constructorLabel
@@ -34,3 +36,6 @@ et:
 La clause "SELECT" indique les noms des colonnes que je voudrais extraire. J'extrait premièrement l'élément "Season", où j'indique le code de la propriété, et j'en profite pour y retirer l'édition (numéro de saison) et la date de début de la saison.
 
 Suite à cela, les deux clauses "OPTIONAL" extraient le conducteur vainqueur à chaque saison, et l'équipe gagnante (qui n'est pas nécessairement l'équipe du pilote gagnant, mais l'équipe dont les deux conducteurs ont fait le plus de points).
+
+
+Finalement il y'a une ligne pour s'assurer que les résultats soient en anglais et ne se répètent pas

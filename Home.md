@@ -12,7 +12,7 @@ Wiki du Dépôt qui regroupe des informations des automobilistes de la Formule 1
 
 ### Exploration Wikidata:
 
-[Conducteurs de f1](https://github.com/Yoan0/Automobilistes/wiki/Wikidata-Exploration)
+[Conducteurs de f1](https://github.com/Yoan0/Automobilistes/wiki/Wikidata-%E2%80%90-Pilotes-de-f1)
 
 [Saisons de f1](https://github.com/Yoan0/Automobilistes/wiki/Wikidata-%E2%80%90-Saisons-de-f1)
 

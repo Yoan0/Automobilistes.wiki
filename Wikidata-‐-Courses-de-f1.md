@@ -24,3 +24,23 @@ WHERE {
 
 ```
 Qui prendra toutes les courses associées à tous les championnats. Et pour s'assurer que les résultats fassent sens, les dates (année) de chaque course doivent également correspondre à leurs courses respectives.
+
+J'ai ensuite ajouté une clause pour avoir les code des pays de chaque course, et voila la requette complète:
+```
+SELECT 
+  ?race ?raceLabel (YEAR(?date) AS ?year) ?winner ?winnerLabel ?country
+WHERE {
+  ?race wdt:P361 ?season; 
+        wdt:P585 ?date.
+  ?season wdt:P31 wd:Q108861375.
+
+  OPTIONAL {
+    ?race p:P1346 ?winnerStatement.
+    ?winnerStatement ps:P1346 ?winner.
+  }
+
+  ?race wdt:P17 ?country.
+
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
+}
+```

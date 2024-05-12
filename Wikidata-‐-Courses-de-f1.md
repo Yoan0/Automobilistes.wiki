@@ -28,7 +28,7 @@ Qui prendra toutes les courses associées à tous les championnats. Et pour s'as
 J'ai ensuite ajouté une clause pour avoir les code des pays de chaque course, et voila la requette complète:
 ```
 SELECT 
-  ?race ?raceLabel (YEAR(?date) AS ?year) ?winner ?winnerLabel ?country
+  ?race ?raceLabel (YEAR(?date) AS ?year) ?winner ?country
 WHERE {
   ?race wdt:P361 ?season; 
         wdt:P585 ?date.

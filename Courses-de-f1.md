@@ -12,7 +12,7 @@ WHERE {
 Mais cela ne me donnait que les courses entre 2021 et 2024. Après avoir enquêté, je me suis rendu compte que avant 2021, les courses n'avaient pas comme "instance of" "Formula one grand prix". Donc, j'ai dû changer ma manière de chercher. J'ai vu que toutes les courses depuis le début ont la propriété "part of" et, associée à cette propriété, le championnat dans lequel cette course s'est réalisée. Donc, comme j'avais déjà cherché les championnats de F1 dans une requête précédente, j'ai fait le code suivant:
 ```
 SELECT 
-  ?race ?raceLabel ?season ?seasonLabel (YEAR(?date) AS ?year)
+  ?race ?raceLabel (YEAR(?date) AS ?year)
 WHERE {
   ?race wdt:P361 ?season; 
         wdt:P585 ?date.
@@ -20,6 +20,7 @@ WHERE {
 
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
 }
+
 
 ```
 Qui prendra toutes les courses associées à tous les championnats. Et pour s'assurer que les résultats fassent sens, les dates (année) de chaque course doivent également correspondre à leurs courses respectives.

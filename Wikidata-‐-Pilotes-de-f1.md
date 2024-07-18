@@ -109,7 +109,7 @@ GROUP BY ?item ?itemLabel
 
 
 
-Requete SPARQL: https://w.wiki/9kmN
+Requete SPARQL: https://w.wiki/AhVv
 ### Tous ensempble:
 ```
 SELECT DISTINCT ?item ?itemLabel ?wins ?birthYear (SAMPLE(?nationalityLabel) AS ?nationality) WHERE {

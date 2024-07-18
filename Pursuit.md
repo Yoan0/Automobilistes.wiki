@@ -16,7 +16,8 @@ SELECT DISTINCT ?item WHERE {
 
 
 
-J'ai ensuite exporté le résultat en .json, et avec l'outil "select and replace" du site [json editor](https://jsoneditoronline.org/#left=local.dakuwu) j'ai enlevé le lien de chaque conducteur, en laissant que le code "Q1GH...", j'ai ensuite remplacé le Q par un "wd:"
+J'ai ensuite exporté le résultat en .json, et avec l'outil "select and replace" du site [json editor](https://jsoneditoronline.org/#left=local.dakuwu) j'ai enlevé le lien de chaque conducteur, en laissant que le code "Q1GH...", j'ai ensuite remplacé les séparations par le préfix de wikidata "wd: ", obtenant ainsi, une liste, avec tous les codes de conducteurs wd:Q172111 wd:Q172205 wd:......
+
 
 
 Avec cette nouvelle liste, je l'ai mise dans le code suivant sur wikidata:

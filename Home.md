@@ -23,7 +23,7 @@ Wiki du Dépôt qui regroupe des informations des automobilistes de la Formule 1
 
 [Courses de f1](https://github.com/Yoan0/Automobilistes/wiki/Wikidata-%E2%80%90-Courses-de-f1)
 
-[pursuit](https://github.com/Yoan0/Automobilistes/wiki/Pursuit)
+[pursuit](https://github.com/Yoan0/Automobilistes/wiki/Wikidata-%E2%80%90-Pursuit)
 
 ## Analyse/questions
 [Questionnement](https://github.com/Yoan0/Automobilistes/wiki/Questionnement)

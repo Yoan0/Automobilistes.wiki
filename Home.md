@@ -17,13 +17,15 @@ Wiki du Dépôt qui regroupe des informations des automobilistes de la Formule 1
 
 ### Exploration Wikidata:
 
-[Conducteurs de f1](https://github.com/Yoan0/Automobilistes/wiki/Wikidata-%E2%80%90-Pilotes-de-f1)
+[Conducteurs de F1](https://github.com/Yoan0/Automobilistes/wiki/Wikidata-%E2%80%90-Pilotes-de-f1)
 
-[Saisons de f1](https://github.com/Yoan0/Automobilistes/wiki/Wikidata-%E2%80%90-Saisons-de-f1)
+[Saisons de F1](https://github.com/Yoan0/Automobilistes/wiki/Wikidata-%E2%80%90-Saisons-de-f1)
 
-[Courses de f1](https://github.com/Yoan0/Automobilistes/wiki/Wikidata-%E2%80%90-Courses-de-f1)
+[Courses de F1](https://github.com/Yoan0/Automobilistes/wiki/Wikidata-%E2%80%90-Courses-de-f1)
 
 [pursuit](https://github.com/Yoan0/Automobilistes/wiki/Wikidata-%E2%80%90-Pursuit)
+
+[équipes de F1](https://github.com/Yoan0/Automobilistes/wiki/Wikidata-%E2%80%90-%C3%A9quipes-(%C3%A9curies))
 
 ## Analyse/questions
 [Questionnement](https://github.com/Yoan0/Automobilistes/wiki/Questionnement)

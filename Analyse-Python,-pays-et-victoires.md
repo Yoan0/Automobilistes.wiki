@@ -30,7 +30,7 @@ J'ai finalement plotté les données ensemble:
 
 
 
-Même si on peut voire une légère corrélation linéaire, positive, celle si reste très dispersée, ce qui se confirme avec le coefficient de corrélation (corr=0.17)
+Même si on peut voire une légère tendance de correlation linéaire, positive, celle si reste très dispersée, ce qui se confirme avec le coefficient de corrélation (corr=0.17)
 
 
 Donc non, on ne peut pas conclure que la richesse d'un pays influence la quantité de victoires; il existe d'autres variables comme la culture automobiliste, l’inégalité dans le pays, etc.

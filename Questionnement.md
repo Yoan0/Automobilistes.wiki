@@ -1,8 +1,6 @@
-# Questions de recherche/problematiques:
+# Questions de recherche/problématiques:
 
 
--Nationalité en fonction des victoires
+-Est que les conducteurs provenant de pays plus riches, ont un avantage?
 
--Comment est que le milleux sociale affecte les victoires/championnats d'un conducteur?
-
--Est que les meilleures conducteurs viennent de familles avec une histoire dans l'automobilisme?
+-Comment est que l'age des pilotes affecte les victoires dans la f1?

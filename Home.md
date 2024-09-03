@@ -29,3 +29,4 @@ Wiki du Dépôt qui regroupe des informations des automobilistes de la Formule 1
 
 ## Analyse/questions
 [Questionnement](https://github.com/Yoan0/Automobilistes/wiki/Questionnement)
+[Question Nationalités](https://github.com/Yoan0/Automobilistes/wiki/Analyse-Python,-pays-et-victoires)

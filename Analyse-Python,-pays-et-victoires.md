@@ -23,10 +23,12 @@ ORDER BY
 
 J'ai ensuite regroupé cette liste avec une liste csv de chaque pays, et son pib par habitant [Source](https://databank.worldbank.org/reports.aspx?source=2&series=NY.GDP.PCAP.PP.CD&country=)
 
+![image](https://github.com/user-attachments/assets/ba029ce5-1554-46cd-a712-3d38c93d475a)
 
 J'ai finalement plotté les données ensemble:
 
-![image](https://github.com/user-attachments/assets/0964683d-8b66-4ecb-ada9-d1a2d9240af7)
+![Capture d'écran 2024-09-01 140027](https://github.com/user-attachments/assets/0fe5c972-f5ff-4067-ba08-7475f81b088c)
+
 
 
 

@@ -3,35 +3,30 @@
 --------------
 
 Person: (
-pk_Driver, Name, fk_surname, fk_Birthplace, Age, fk_Num_World_Championships, fk_Wins, Active_Years, Familiy_in_sport, fk_Team
+pk_Driver, Name, Wins, BirthYear, Nationality, fk_Num_World_Championships, fk Team_pursuit
 )
 
 
 Teams: (
-pk_Team, Name, Age, fk_Championships, fk_Wins, fk_Drivers_pursuit, fk_Nationality
+pk_Team, Name, Wins, Nationality, fk_Championships, fk_Drivers_pursuit
 )
-
 
 
 Season: (
-pk_Season, Season Debut, Season Finale, World_Champion, Constructor_Champion, Year
+pk_Season, Year, Length, World_Champion, Constructor_Champion
 )
 
+
 Race: (
-pk_Race, Winner, fk_Location, Date
+pk_Race, Race Name, Winner, Date, fk_Location
 )
 
 
 Geographical Place: (
-pk_Place, Country, Continent, City
-)
-
-
-Appelation : (
-pk_appelation, fk_Name, Nickname, Language
+pk_Place, Country, Continent
 )
 
 
 Pursuit: (
-pk_Pursuit, Date_Beginning, Date End, ??????
+pk_Pursuit, Driver, Team, Date_Beginning, Date End
 )

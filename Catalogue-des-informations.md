@@ -3,35 +3,30 @@ Cette page contiens les classes d'information dans laquelle sera divisé ma popu
 # Person
 
 * Name
-* Surname(?
-* Birthplace
-* Age
-* N° World Championships
 * Wins
-* Active Years
-* Familiy in the sport
+* BirtYear
+* Nationaly
+* N° World Championships
 * Team
 
 # Teams
 
 * Name
-* Age
-* Championships
 * Wins
-* Drivers
 * Nationality
+* Championships
+* Drivers
 
 # Season
 
-* Season Debut
-* Season Finale
-* Ammount of races
+* Year
+* Ammount of races (Lengh)
 * World Champion
 * Constructor Champion
-* Year
 
 # Race
 
+* Name
 * Winner
 * Location
 * Date
@@ -40,15 +35,11 @@ Cette page contiens les classes d'information dans laquelle sera divisé ma popu
 
 * Country
 * Continent
-* City
 
-# Appelation
-
-* Name
-* Nickname
-* Language
 
 # Pursuit
 
+* Driver
+* Team
 * Date Beginning
 * Date End
